@@ -1,0 +1,8 @@
+# Los scripts se ejecutan en Linux: forzar finales de línea LF aunque se
+# clone o edite desde Windows (un CRLF rompe bash: "$'\r': command not found").
+* text=auto eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.env text eol=lf
+*.example text eol=lf
+*.png binary

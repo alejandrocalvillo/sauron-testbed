@@ -1,0 +1,33 @@
+# --- Configuración local (cada testbed tiene la suya) ---
+config/testbed.env
+config/ENABLE_UPLINK
+
+# --- Datos: NUNCA se suben al repositorio ---
+*.pcap
+*.pcapng
+*.pcap.gz
+*.cap
+*.csv
+*.csv.gz
+*.pkl
+*.parquet
+*.log
+sauron_corpus/
+raw/
+incoming/
+labeled/
+data/
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- Editores / sistema ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
